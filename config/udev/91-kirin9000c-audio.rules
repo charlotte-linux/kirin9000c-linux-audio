@@ -1,0 +1,18 @@
+# Huawei Kirin 9000C / Qingyun ALSA audio routing for PipeWire (ACP) & PulseAudio.
+# MIT License — kirin9000c-linux-audio
+#
+# Sets BOTH ACP_PROFILE_SET (PipeWire / WirePlumber) and PULSE_PROFILE_SET
+# (PulseAudio) so the analog-less-machine-card (asp-codec-codecless +
+# hwcxext_codec) loads proper ASP interface switches (AUDIO_INTF2_SWITCH,
+# AUDIO_INTF3_SWITCH, DP_AUDIO_SWITCH) and jack-based port routing automatically.
+
+SUBSYSTEM!="sound", GOTO="kirin9000c_audio_end"
+ACTION!="add|change", GOTO="kirin9000c_audio_end"
+KERNEL!="card*", GOTO="kirin9000c_audio_end"
+
+SUBSYSTEMS=="platform", DRIVERS=="analog-less-machine", ENV{ACP_PROFILE_SET}="kirin9000c-huawei.conf", ENV{PULSE_PROFILE_SET}="kirin9000c-huawei.conf"
+SUBSYSTEMS=="platform", DRIVERS=="analog-less-machine-card", ENV{ACP_PROFILE_SET}="kirin9000c-huawei.conf", ENV{PULSE_PROFILE_SET}="kirin9000c-huawei.conf"
+SUBSYSTEMS=="platform", DRIVERS=="hwcxext_sound", ENV{ACP_PROFILE_SET}="kirin9000c-huawei.conf", ENV{PULSE_PROFILE_SET}="kirin9000c-huawei.conf"
+SUBSYSTEMS=="platform", DRIVERS=="hwcxextcard", ENV{ACP_PROFILE_SET}="kirin9000c-huawei.conf", ENV{PULSE_PROFILE_SET}="kirin9000c-huawei.conf"
+
+LABEL="kirin9000c_audio_end"
