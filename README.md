@@ -6,7 +6,7 @@
 
 > **麒麟 9000C 开源 Linux 配套生态**：
 > - GPU 原生 Wayland / GLVND / Mesa GBM / Flatpak 硬件加速：[maleoon910-wayland-compat](https://github.com/meanlint/maleoon910-wayland-compat)
-> - Fedora 性能调优（CPU 调频 / ZRAM / dracut）：[kirin9000c-fedora-tuning](https://github.com/meanlint/kirin9000c-fedora-tuning)
+> - Fedora TuneD CPU 调频方案（面向保留 `tuned` / 笔记本电源模式切换的用户；**台式机 Fedora 用户建议直接停用或卸载 `tuned` / `tuned-ppd`**，使用原厂内核默认满频与 `cpuidle`）：[kirin9000c-fedora-tuning](https://github.com/meanlint/kirin9000c-fedora-tuning)
 
 ---
 
