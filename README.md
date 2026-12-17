@@ -5,7 +5,7 @@
 同时原生支持 **PipeWire（`alsa-card-profile` / ACP）** 与 **PulseAudio**。
 
 > **麒麟 9000C 开源 Linux 配套生态**：
-> - GPU 原生 Wayland / GLVND / Mesa GBM / Flatpak 硬件加速：[maleoon910-wayland-compat](https://github.com/meanlint/maleoon910-wayland-compat)
+> - GPU 原生 Wayland / GLVND / Mesa GBM / Flatpak 硬件加速：[maleoon910-wayland-compat](https://github.com/charlotte-linux/maleoon910-wayland-compat)
 > - Fedora TuneD CPU 调频方案（面向保留 `tuned` / 笔记本电源模式切换的用户；**台式机 Fedora 用户建议直接停用或卸载 `tuned` / `tuned-ppd`**，使用原厂内核默认满频与 `cpuidle`）：[kirin9000c-fedora-tuning](https://github.com/meanlint/kirin9000c-fedora-tuning)
 
 ---
@@ -54,26 +54,26 @@
 
 ## 快速安装
 
-所有通用预打包产物均发布在 [GitHub Releases](https://github.com/meanlint/kirin9000c-linux-audio/releases/latest)（附 `SHA256SUMS`）：
+所有通用预打包产物均发布在 [GitHub Releases](https://github.com/charlotte-linux/kirin9000c-linux-audio/releases/latest)（附 `SHA256SUMS`）：
 
 ### 方式一：Fedora / openSUSE / RHEL 系（通用 `noarch` RPM，推荐）
 
 ```bash
 sudo dnf install --nogpgcheck \
-  https://github.com/meanlint/kirin9000c-linux-audio/releases/download/v1.0.0/kirin9000c-linux-audio-1.0.0-1.noarch.rpm
+  https://github.com/charlotte-linux/kirin9000c-linux-audio/releases/download/v1.0.0/kirin9000c-linux-audio-1.0.0-1.noarch.rpm
 ```
 
 ### 方式二：Debian / Ubuntu / Armbian / Deepin 系（通用 `_all.deb`，推荐）
 
 ```bash
-curl -LO https://github.com/meanlint/kirin9000c-linux-audio/releases/download/v1.0.0/kirin9000c-linux-audio_1.0.0-1_all.deb
+curl -LO https://github.com/charlotte-linux/kirin9000c-linux-audio/releases/download/v1.0.0/kirin9000c-linux-audio_1.0.0-1_all.deb
 sudo apt install ./kirin9000c-linux-audio_1.0.0-1_all.deb
 ```
 
 ### 方式三：Arch Linux ARM / Gentoo / 任意发行版（通用脚本安装）
 
 ```bash
-git clone https://github.com/meanlint/kirin9000c-linux-audio.git
+git clone https://github.com/charlotte-linux/kirin9000c-linux-audio.git
 cd kirin9000c-linux-audio
 sudo ./scripts/install.sh
 ```
