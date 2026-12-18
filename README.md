@@ -2,11 +2,11 @@
 
 适用于华为麒麟 9000C（`analog-less-machine-card` / `asp-codec-codecless` / `hwcxext_codec`）的原生 ALSA Card Profile 音频路由配置包，同时兼容 **PipeWire（ACP）** 与 **PulseAudio**。
 
-> 纯文本配置（MIT 协议），不包含任何闭源二进制，适用于 Fedora、Debian、Ubuntu、Arch Linux ARM、openSUSE 等发行版。
+> 纯文本配置（MIT 协议），不包含任何闭源二进制，适用于 Fedora、Debian、Ubuntu、Arch Linux ARM、openSUSE 等发行版。**本包仅针对原厂 5.10 内核；社区主线 6.18 内核（[linux-kirin9000c-lts](https://github.com/charlotte-linux/linux-kirin9000c-lts)）已采用标准 ALSA 双声卡方案，无需安装本包（双系统共存亦无冲突）。**
 
 ## 背景与原理
 
-在原厂 5.10 内核或社区主线 6.18 内核（[linux-kirin9000c-lts](https://github.com/charlotte-linux/linux-kirin9000c-lts)）上运行第三方 Linux 发行版时，麒麟 9000C 板载声卡通常会遇到两个问题：
+在原厂 5.10 内核上运行第三方 Linux 发行版时，麒麟 9000C 板载声卡通常会遇到两个问题：
 1. 有声视频在浏览器或播放器（mpv / Haruna）中卡在第一帧无法前进，静音播放正常；
 2. 前后 3.5mm 耳机、扬声器、HDMI / DP 音频与麦克风无声，或插拔后无法自动切换。
 
